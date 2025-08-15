@@ -1,0 +1,184 @@
+{
+  "scanTime": "2025-08-07T04:01:19.791Z",
+  "statistics": {
+    "totalFiles": 1,
+    "totalVariables": 6,
+    "byType": {
+      "string": 5,
+      "object": 1
+    },
+    "byFile": {
+      "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts": 6
+    }
+  },
+  "results": [
+    {
+      "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+      "variableName": "API_URL",
+      "variableValue": "https://api.example.com",
+      "variableType": "string",
+      "location": {
+        "line": 2,
+        "column": 7,
+        "startPos": 60,
+        "endPos": 95
+      },
+      "matchedPattern": "PI_URL = \"https://api.example.com\";"
+    },
+    {
+      "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+      "variableName": "API_KEY",
+      "variableValue": "sk-1234567890abcdef",
+      "variableType": "string",
+      "location": {
+        "line": 3,
+        "column": 7,
+        "startPos": 103,
+        "endPos": 134
+      },
+      "matchedPattern": "PI_KEY = \"sk-1234567890abcdef\";"
+    },
+    {
+      "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+      "variableName": "config",
+      "variableValue": {
+        "endpoint": "https://service.example.com/v1",
+        "retries": 3,
+        "debug": true
+      },
+      "variableType": "object",
+      "location": {
+        "line": 5,
+        "column": 7,
+        "startPos": 167,
+        "endPos": 253
+      },
+      "matchedPattern": "onfig = {\n  endpoint: \"https://service.example.com/v1\",\n  retries: 3,\n  debug: true\n};"
+    },
+    {
+      "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+      "variableName": "endpoint",
+      "variableValue": "https://service.example.com/v1",
+      "variableType": "string",
+      "location": {
+        "line": 6,
+        "column": 3,
+        "startPos": 180,
+        "endPos": 188
+      },
+      "matchedPattern": "ndpoint:"
+    },
+    {
+      "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+      "variableName": "baseUrl",
+      "variableValue": "https://app.example.com",
+      "variableType": "string",
+      "location": {
+        "line": 10,
+        "column": 7,
+        "startPos": 261,
+        "endPos": 296
+      },
+      "matchedPattern": "aseUrl = \"https://app.example.com\";"
+    },
+    {
+      "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+      "variableName": "websocketUrl",
+      "variableValue": "wss://realtime.example.com",
+      "variableType": "string",
+      "location": {
+        "line": 11,
+        "column": 7,
+        "startPos": 304,
+        "endPos": 347
+      },
+      "matchedPattern": "ebsocketUrl = \"wss://realtime.example.com\";"
+    }
+  ],
+  "resultsByFile": {
+    "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts": [
+      {
+        "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+        "variableName": "API_URL",
+        "variableValue": "https://api.example.com",
+        "variableType": "string",
+        "location": {
+          "line": 2,
+          "column": 7,
+          "startPos": 60,
+          "endPos": 95
+        },
+        "matchedPattern": "PI_URL = \"https://api.example.com\";"
+      },
+      {
+        "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+        "variableName": "API_KEY",
+        "variableValue": "sk-1234567890abcdef",
+        "variableType": "string",
+        "location": {
+          "line": 3,
+          "column": 7,
+          "startPos": 103,
+          "endPos": 134
+        },
+        "matchedPattern": "PI_KEY = \"sk-1234567890abcdef\";"
+      },
+      {
+        "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+        "variableName": "config",
+        "variableValue": {
+          "endpoint": "https://service.example.com/v1",
+          "retries": 3,
+          "debug": true
+        },
+        "variableType": "object",
+        "location": {
+          "line": 5,
+          "column": 7,
+          "startPos": 167,
+          "endPos": 253
+        },
+        "matchedPattern": "onfig = {\n  endpoint: \"https://service.example.com/v1\",\n  retries: 3,\n  debug: true\n};"
+      },
+      {
+        "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+        "variableName": "endpoint",
+        "variableValue": "https://service.example.com/v1",
+        "variableType": "string",
+        "location": {
+          "line": 6,
+          "column": 3,
+          "startPos": 180,
+          "endPos": 188
+        },
+        "matchedPattern": "ndpoint:"
+      },
+      {
+        "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+        "variableName": "baseUrl",
+        "variableValue": "https://app.example.com",
+        "variableType": "string",
+        "location": {
+          "line": 10,
+          "column": 7,
+          "startPos": 261,
+          "endPos": 296
+        },
+        "matchedPattern": "aseUrl = \"https://app.example.com\";"
+      },
+      {
+        "filePath": "/Users/lijiajuan/Documents/my-projects/static-variable-scanner/examples/vite/src/main.ts",
+        "variableName": "websocketUrl",
+        "variableValue": "wss://realtime.example.com",
+        "variableType": "string",
+        "location": {
+          "line": 11,
+          "column": 7,
+          "startPos": 304,
+          "endPos": 347
+        },
+        "matchedPattern": "ebsocketUrl = \"wss://realtime.example.com\";"
+      }
+    ]
+  }
+}
